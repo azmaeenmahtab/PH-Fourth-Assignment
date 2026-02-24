@@ -55,9 +55,6 @@ function handleInterviewedJobShow(){
         renderJobs(interviewedJobs);
     }
 
-        document.getElementById("total-job-num").textContent = alljobs.length;
-    document.getElementById("interviewed-job-num").textContent = interviewedJobs.length;
-    document.getElementById("rejected-job-num").textContent = rejectedJobs.length;
 }
 function handleAllJobShow(){
     currentview = "all";
@@ -68,9 +65,6 @@ function handleAllJobShow(){
     }else{
         renderJobs(alljobs);
     }
-        document.getElementById("total-job-num").textContent = alljobs.length;
-    document.getElementById("interviewed-job-num").textContent = interviewedJobs.length;
-    document.getElementById("rejected-job-num").textContent = rejectedJobs.length;
 }
 function handleRejectedJobShow(){
     currentview = "rejected";
@@ -81,9 +75,6 @@ function handleRejectedJobShow(){
     }else{
         renderJobs(rejectedJobs);
     }
-        document.getElementById("total-job-num").textContent = alljobs.length;
-    document.getElementById("interviewed-job-num").textContent = interviewedJobs.length;
-    document.getElementById("rejected-job-num").textContent = rejectedJobs.length;
 }
 
 document.getElementById("job-list");
