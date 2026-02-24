@@ -54,13 +54,15 @@ function handleInterviewedJobShow(){
     } else if(currentview === "rejected"){
         document.getElementById("job-number").textContent = rejectedJobs.length;
     }
+
+
     let panel = document.getElementById("job-list");
     if(interviewedJobs.length === 0){
         panel.innerHTML = 
-        "<img src='./assets/jobs.png' alt='No Data' class='mx-auto mt-10 mb-4 w-16 h-16'><br><p class='text-gray-500 text-center'>No rejected jobs yet.</p>";
+        "<img src='./assets/jobs.png' alt='No Data' class='mx-auto mt-10 mb-4 w-16 h-16'><br><p class='text-gray-500 text-center'>No interviewed jobs yet.</p>";
         return;
     }else{
-        renderJobs(interviewedJobs);
+         renderJobs(interviewedJobs);
     }
 
 
@@ -76,7 +78,7 @@ function handleAllJobShow(){
     }
     let panel = document.getElementById("job-list");
     if(alljobs.length === 0){
-        panel.innerHTML = "<img src='./assets/jobs.png' alt='No Data' class='mx-auto mb-4 mt-10 w-16 h-16'><br><p class='text-gray-500 text-center'>No rejected jobs yet.</p>";
+        panel.innerHTML = "<img src='./assets/jobs.png' alt='No Data' class='mx-auto mb-4 mt-10 w-16 h-16'><br><p class='text-gray-500 text-center'>No jobs yet.</p>";
         return;
     }else{
         renderJobs(alljobs);

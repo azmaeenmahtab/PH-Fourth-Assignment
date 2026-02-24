@@ -9,7 +9,7 @@ function renderJobs(jobs) {
                     <div class="text-sm text-gray-500 mb-2">
                         ${job.location} &bull; ${job.working_type} &bull; ${job.salary}
                     </div>
-                    ${job.status === "not applied" ? "" : `<span class="badge badge-md bg-blue-100 text-blue-700 font-semibold mb-2">${job.status}</span>`}
+                    ${job.status === "not applied" ? `<span class="badge badge-md bg-blue-100 text-blue-700 font-semibold mb-2">${job.status}</span>` : job.status === "rejected" ? `<span class="badge badge-md bg-red-100 text-red-700 font-semibold mb-2">${job.status}</span>` : `<span class="badge badge-md bg-green-100 text-green-700 font-semibold mb-2">${job.status}</span>`}
                     
                     <p class="text-gray-600 mb-4">${job.description}</p>
                     <button onclick="handleInterviewBtnClick(${job.id})" class="btn btn-outline btn-success btn-sm mr-2">INTERVIEW</button>
@@ -26,19 +26,16 @@ function renderJobs(jobs) {
     document.getElementById("interviewed-job-num").textContent = interviewedJobs.length;
     document.getElementById("rejected-job-num").textContent = rejectedJobs.length;
 
-    if(currentview === "all"){
+    if (currentview === "all") {
         document.getElementById("job-number").textContent = alljobs.length;
-    } else if(currentview === "interviewed"){
+    } else if (currentview === "interviewed") {
         document.getElementById("job-number").textContent = interviewedJobs.length;
-    } else if(currentview === "rejected"){
+    } else if (currentview === "rejected") {
         document.getElementById("job-number").textContent = rejectedJobs.length;
     }
 
 
-    document.getElementById("all-job-btn").classList.toggle("btn-active", currentview === "all");
-    document.getElementById("interviewed-job-btn").classList.toggle("btn-active", currentview === "interviewed");
-    document.getElementById("rejected-job-btn").classList.toggle("btn-active", currentview === "rejected");
- }
+}
 
 document.addEventListener('DOMContentLoaded', () => {
     renderJobs(alljobs);
