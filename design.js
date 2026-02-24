@@ -11,7 +11,7 @@
                     </div>
                     <span class="badge badge-md bg-blue-100 text-blue-700 font-semibold mb-2">NOT APPLIED</span>
                     <p class="text-gray-600 mb-4">${job.description}</p>
-                    <button class="btn btn-outline btn-success btn-sm mr-2">INTERVIEW</button>
+                    <button onclick="handleInterviewBtnClick(${job.id})" class="btn btn-outline btn-success btn-sm mr-2">INTERVIEW</button>
                     <button class="btn btn-outline btn-error btn-sm">REJECTED</button>
                 </div>
                 <button class="btn rounded-full btn-ghost btn-sm text-gray-400 hover:text-red-500 absolute top-4 right-4 px-2">

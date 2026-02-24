@@ -33,37 +33,19 @@
         <div>
             <h1 class="text-2xl font-bold text-[#183153] mb-4">Available Jobs</h1>
             <div class="mb-5">
-                <button class="btn btn-primary mr-2">All</button>
-                <button class="btn btn-primary mr-2">Interview</button>
-                <button class="btn btn-primary">Rejected</button>
+                <button id="all-job-btn" class="btn btn-primary mr-2">All</button>
+                <button id="interview-btn" onclick="handleInterviewedJobShow()" class="btn btn-primary mr-2">Interview</button>
+                <button id="rejected-btn" class="btn btn-primary">Rejected</button>
             </div>
 
             <div id="job-list">
-             </div>
+            </div>
         </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     </div>
     <script src="data.js"></script>
     <script src="design.js"></script>
+    <script src="features.js"></script>
 </body>
 
 </html>

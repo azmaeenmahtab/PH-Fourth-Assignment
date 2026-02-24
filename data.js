@@ -80,3 +80,7 @@ const alljobs = [
         description: "Create and maintain technical documentation for software products.",
     },
 ]
+
+const interviewedJobs = alljobs.filter(job => job.status === "interviewed");
+
+const rejectedJobs = alljobs.filter(job => job.status === "rejected");
