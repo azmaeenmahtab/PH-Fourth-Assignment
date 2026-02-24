@@ -1,11 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>JOB Application Tracker</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    
+
+<body class="p-4 flex justify-center items-center max-w-[1200px] mx-auto">
+    <div class="w-full">
+        <div class="w-full pb-10 mb-10 border-b">
+            <h4 class="text-3xl font-bold text-[#183153] mb-6">Job Application Tracker</h4>
+            <div class="flex gap-6">
+                <div class="card bg-base-100 shadow-md w-full p-6 flex-1">
+                    <h1 class="text-md font-medium text-gray-500 mb-2">Total</h1>
+                    <p class="text-3xl font-bold text-[#183153]">8</p>
+                </div>
+                <div class="card bg-base-100 shadow-md w-full p-6 flex-1">
+                    <h1 class="text-md font-medium text-gray-500 mb-2">Interview</h1>
+                    <p class="text-3xl font-bold text-green-500">0</p>
+                </div>
+                <div class="card bg-base-100 shadow-md w-full p-6 flex-1">
+                    <h1 class="text-md font-medium text-gray-500 mb-2">Rejected</h1>
+                    <p class="text-3xl font-bold text-red-500">0</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div>
+            <h1 class="text-2xl font-bold text-[#183153] mb-4">Available Jobs</h1>
+            <div class="mb-5">
+                <button class="btn btn-primary mr-2">All</button>
+                <button class="btn btn-primary mr-2">Interview</button>
+                <button class="btn btn-primary">Rejected</button>
+            </div>
+
+            <div id="job-list">
+             </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+    <script src="data.js"></script>
+    <script src="design.js"></script>
 </body>
+
 </html>
