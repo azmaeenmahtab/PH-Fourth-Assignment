@@ -1,4 +1,6 @@
-const alljobs = [
+let currentview = "all";
+
+let alljobs = [
     {
         id: 1,
         title: "Software Engineer",
@@ -81,6 +83,6 @@ const alljobs = [
     },
 ]
 
-const interviewedJobs = alljobs.filter(job => job.status === "interviewed");
+let interviewedJobs = alljobs.filter(job => job.status === "interviewed");
 
-const rejectedJobs = alljobs.filter(job => job.status === "rejected");
+let rejectedJobs = alljobs.filter(job => job.status === "rejected");
