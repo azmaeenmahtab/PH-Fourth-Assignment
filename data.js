@@ -1,5 +1,6 @@
 let currentview = "all";
 
+
 let alljobs = [
     {
         id: 1,
@@ -86,3 +87,8 @@ let alljobs = [
 let interviewedJobs = alljobs.filter(job => job.status === "interviewed");
 
 let rejectedJobs = alljobs.filter(job => job.status === "rejected");
+
+
+let totaljobcount = alljobs.length;
+let interviewedjobcount = interviewedJobs.length;
+let rejectedjobcount = rejectedJobs.length;

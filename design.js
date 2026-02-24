@@ -15,7 +15,7 @@ function renderJobs(jobs) {
                     <button onclick="handleInterviewBtnClick(${job.id})" class="btn btn-outline btn-success btn-sm mr-2">INTERVIEW</button>
                     <button onclick="handleRejectBtnClick(${job.id})" class="btn btn-outline btn-error btn-sm">REJECTED</button>
                 </div>
-                <button class="btn rounded-full btn-ghost btn-sm text-gray-400 hover:text-red-500 absolute top-4 right-4 px-2">
+                <button onclick="handleDeleteJob(${job.id})" class="btn rounded-full btn-ghost btn-sm text-gray-400 hover:text-red-500 absolute top-4 right-4 px-2">
                     <img src="./assets/Trash.png" alt="Delete" class="w-4 h-4">
                 </button>
             </div>
@@ -25,7 +25,20 @@ function renderJobs(jobs) {
     document.getElementById("total-job-num").textContent = alljobs.length;
     document.getElementById("interviewed-job-num").textContent = interviewedJobs.length;
     document.getElementById("rejected-job-num").textContent = rejectedJobs.length;
-}
+
+    if(currentview === "all"){
+        document.getElementById("job-number").textContent = alljobs.length;
+    } else if(currentview === "interviewed"){
+        document.getElementById("job-number").textContent = interviewedJobs.length;
+    } else if(currentview === "rejected"){
+        document.getElementById("job-number").textContent = rejectedJobs.length;
+    }
+
+
+    document.getElementById("all-job-btn").classList.toggle("btn-active", currentview === "all");
+    document.getElementById("interviewed-job-btn").classList.toggle("btn-active", currentview === "interviewed");
+    document.getElementById("rejected-job-btn").classList.toggle("btn-active", currentview === "rejected");
+ }
 
 document.addEventListener('DOMContentLoaded', () => {
     renderJobs(alljobs);

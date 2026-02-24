@@ -13,7 +13,7 @@
     <div class="w-full">
         <div class="w-full pb-10 mb-10 border-b">
             <h4 class="text-3xl font-bold text-[#183153] mb-6">Job Application Tracker</h4>
-            <div class="flex gap-6">
+            <div class="flex gap-6 md:flex-row flex-col ">
                 <div class="card bg-base-100 shadow-md w-full p-6 flex-1">
                     <h1 class="text-md font-medium text-gray-500 mb-2">Total</h1>
                     <p id="total-job-num" class="text-3xl font-bold text-[#183153]"></p>
@@ -31,7 +31,10 @@
 
 
         <div>
+            <div class="flex justify-between items-center mb-5">
             <h1 class="text-2xl font-bold text-[#183153] mb-4">Available Jobs</h1>
+            <p><span id="job-number"></span> jobs</p>
+            </div>
             <div class="mb-5">
                 <button id="all-job-btn" onclick="handleAllJobShow()" class="btn btn-primary mr-2">All</button>
                 <button id="interview-btn" onclick="handleInterviewedJobShow()" class="btn btn-primary mr-2">Interview</button>
