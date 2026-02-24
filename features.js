@@ -24,5 +24,23 @@ function handleInterviewedJobShow(){
         renderJobs(interviewedJobs);
     }
 }
+function handleAllJobShow(){
+    const panel = document.getElementById("job-list");
+    if(interviewedJobs.length === 0){
+        panel.innerHTML = "<p class='text-gray-500 text-center mt-10'>No interviewed jobs yet.</p>";
+        return;
+    }else{
+        renderJobs(interviewedJobs);
+    }
+}
+function handleRejectedJobShow(){
+    const panel = document.getElementById("job-list");
+    if(interviewedJobs.length === 0){
+        panel.innerHTML = "<p class='text-gray-500 text-center mt-10'>No interviewed jobs yet.</p>";
+        return;
+    }else{
+        renderJobs(interviewedJobs);
+    }
+}
 
 document.getElementById("job-list")

@@ -9,7 +9,7 @@
                     <div class="text-sm text-gray-500 mb-2">
                         ${job.location} &bull; ${job.working_type} &bull; ${job.salary}
                     </div>
-                    <span class="badge badge-md bg-blue-100 text-blue-700 font-semibold mb-2">NOT APPLIED</span>
+                    <span class="badge badge-md bg-blue-100 text-blue-700 font-semibold mb-2">${job.status}</span>
                     <p class="text-gray-600 mb-4">${job.description}</p>
                     <button onclick="handleInterviewBtnClick(${job.id})" class="btn btn-outline btn-success btn-sm mr-2">INTERVIEW</button>
                     <button class="btn btn-outline btn-error btn-sm">REJECTED</button>
